@@ -52,6 +52,8 @@ if [ -n "${BASH_VERSION:-}" ] && [ -n "$controlfolder" ] && [ -f "$controlfolder
     if [ -n "${sdl_controllerconfig:-}" ] && [ -z "${SDL_GAMECONTROLLERCONFIG:-}" ]; then
         export SDL_GAMECONTROLLERCONFIG="$sdl_controllerconfig"
     fi
+    [ -n "${DISPLAY_WIDTH:-}" ] && export DISPLAY_WIDTH
+    [ -n "${DISPLAY_HEIGHT:-}" ] && export DISPLAY_HEIGHT
     if [ -n "${PM_PIPE:-}" ] && [ -p "$PM_PIPE" ] && command -v PortMasterDialogExit >/dev/null 2>&1; then
         PortMasterDialogExit 2>/dev/null || true
     fi
