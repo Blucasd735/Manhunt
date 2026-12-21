@@ -62,6 +62,16 @@ A native ARM64 static recompilation and translation layer port of **Manhunt** (O
 * **First Boot / Level Loading:** On the first launch or when entering a new level for the first time, the renderer compiles OpenGL ES shaders and saves them to `/roms/ports/manhunt/cache/progcache.bin`. Subsequent boots and level loads reuse these cached binaries for faster startup and reduced gameplay stutter.
 * **Target Hardware:** Tuned for the R36S Cortex-A35 (`1296 MHz`) and Mali-G31 GPU at `640x480` with a `30 FPS` frame-pacing cap.
 
+### Support the Project & Sponsors
+
+Porting classic games to native Linux ARM64 on low-power hardware like the R36S takes many hours of engineering, profiling, debugging, and optimization. All releases remain free and open-source, following a bring-your-own-files model with no paywalls.
+
+If you enjoy this port and want to help sustain ongoing maintenance and fund new open-source ARM64 ports for the community, consider becoming a supporter on GitHub Sponsors:
+
+* **GitHub Sponsors:** [https://github.com/sponsors/Blucasd735](https://github.com/sponsors/Blucasd735)
+
+Your support directly helps cover development time, hardware testing, and new porting research.
+
 ### Legal Notice
 
 All trademarks, game assets, audio, and original software belong to **Rockstar Games** and **Take-Two Interactive Software, Inc.** This repository contains only the compatibility/recompilation wrapper and build documentation.
@@ -127,6 +137,16 @@ Um port nativo em ARM64 baseado em recompilação estática e camada de traduç�
 
 * **Primeira Inicialização / Carregamento de Fases:** Na primeira execução ou ao entrar em uma fase pela primeira vez, o renderizador compila os shaders OpenGL ES e os salva em `/roms/ports/manhunt/cache/progcache.bin`. Nas execuções seguintes, esses binários são reaproveitados para acelerar o carregamento e reduzir engasgos durante o gameplay.
 * **Hardware Alvo:** Ajustado para o processador Cortex-A35 (`1296 MHz`) e GPU Mali-G31 do R36S em `640x480` com limite de *frame pacing* em `30 FPS`.
+
+### Apoie o Projeto e Sponsors
+
+Portar jogos clássicos de forma nativa para Linux ARM64 em hardwares limitados como o R36S exige muitas horas de engenharia, análise de desempenho, depuração e otimização. Todos os *releases* permanecem gratuitos e de código aberto, no modelo em que o usuário fornece seus próprios arquivos, sem *paywalls*.
+
+Se você curte este port e quer ajudar a manter as atualizações e viabilizar novos ports ARM64 *open-source* para a comunidade, considere apoiar pelo GitHub Sponsors:
+
+* **GitHub Sponsors:** [https://github.com/sponsors/Blucasd735](https://github.com/sponsors/Blucasd735)
+
+Seu apoio ajuda diretamente a custear o tempo de desenvolvimento, testes em hardware e pesquisa para novos ports.
 
 ### Aviso Legal
 
